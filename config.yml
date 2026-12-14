@@ -28,8 +28,6 @@ links:
   - type: linkedin
     url: https://www.linkedin.com/in/juan-chica-a21a1558/
     featured: true
-  - type: github
-    url: 
   - type: calendar
     url: https://cal.com/your-handle
     label: Book a meeting
