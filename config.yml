@@ -4,7 +4,7 @@
 # Push to `main` and GitHub Actions rebuilds and deploys your card.
 # ⚠️  This repository is public: only add details you are happy to share.
 
-template: professional # minimal | professional | creative
+template: creative # minimal | professional | creative
 
 site:
   lang: es # en | es
