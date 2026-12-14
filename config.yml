@@ -7,29 +7,29 @@
 template: minimal # minimal | professional | creative
 
 site:
-  lang: en # en | es
+  lang: es # en | es
   credit: true
 
 profile:
-  first_name: Ada
-  last_name: Lovelace
-  title: Software Engineer
-  company: Analytical Engines Ltd.
-  location: London, UK
-  bio: I write programs for machines that don't exist yet. Let's talk about compilers, coffee and open source.
+  first_name: Juan
+  last_name: Chica Chica
+  title: Director Innovación
+  company: Sacyr
+  location: Madrid, España
+  bio: "No tengas miedo de iniciar todo de nuevo. Tu nueva historia podría gustarte más"
   avatar: "" # e.g. assets/avatar.jpg — empty shows your initials
 
 contact:
-  email: ada@example.com
+  email: jchica@sacyr.com
   phone: "+44 20 0000 0000"
   website: https://example.com
 
 links:
   - type: linkedin
-    url: https://www.linkedin.com/in/your-handle
+    url: https://www.linkedin.com/in/juan-chica-a21a1558/
     featured: true
   - type: github
-    url: https://github.com/your-handle
+    url: 
   - type: calendar
     url: https://cal.com/your-handle
     label: Book a meeting
