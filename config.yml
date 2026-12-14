@@ -17,7 +17,7 @@ profile:
   company: Sacyr
   location: Madrid, España
   bio: "No tengas miedo de iniciar todo de nuevo. Tu nueva historia podría gustarte más"
-  avatar: "" # e.g. assets/avatar.jpg — empty shows your initials
+  avatar: "assets/profile.png" # e.g. assets/avatar.jpg — empty shows your initials
 
 contact:
   email: jchica@sacyr.com
